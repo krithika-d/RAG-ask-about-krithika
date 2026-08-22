@@ -1,7 +1,12 @@
 /* krithika-rag-widget.css — styles for the "Ask about Krithika" recruiter widget */
+@keyframes kr-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-11px); }
+}
+
 #kr-widget-launcher {
   position: fixed;
-  bottom: 40px;
+  bottom: 232px;
   right: 28px;
   z-index: 999999;
   display: flex;
@@ -15,21 +20,23 @@
   font: 600 15.5px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   cursor: pointer;
   box-shadow: 0 6px 20px rgba(0,0,0,0.22);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: box-shadow 0.15s ease;
+  animation: kr-bounce 2.2s ease-in-out infinite;
 }
-#kr-widget-launcher:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0,0,0,0.28); }
+#kr-widget-launcher:hover { box-shadow: 0 10px 26px rgba(0,0,0,0.28); animation-play-state: paused; }
+#kr-widget-launcher.kr-active { animation: none; }
 #kr-widget-launcher .kr-dot {
   width: 9px; height: 9px; border-radius: 50%; background: #34d399; flex: none;
 }
 
 #kr-widget-panel {
   position: fixed;
-  bottom: 112px;
+  bottom: 304px;
   right: 28px;
   width: 420px;
   max-width: calc(100vw - 32px);
   height: 620px;
-  max-height: calc(100vh - 150px);
+  max-height: calc(100vh - 340px);
   background: #fff;
   border-radius: 16px;
   box-shadow: 0 20px 60px rgba(0,0,0,0.28);
@@ -97,6 +104,6 @@
 #kr-widget-send:disabled { opacity: 0.5; cursor: not-allowed; }
 
 @media (max-width: 420px) {
-  #kr-widget-panel { right: 12px; left: 12px; width: auto; bottom: 100px; }
-  #kr-widget-launcher { right: 12px; bottom: 24px; }
+  #kr-widget-panel { right: 12px; left: 12px; width: auto; bottom: 160px; max-height: calc(100vh - 200px); }
+  #kr-widget-launcher { right: 12px; bottom: 88px; }
 }
