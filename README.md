@@ -24,6 +24,7 @@ Everything runs client-side in the browser with vanilla JS — three `<script>` 
 
 ## how did I link my RAG to Portfolio (or to any website if you have to)
 
+BEST THING!! you don't need to copy the files into your portfolio repo at all. You can pull them straight from GitHub via jsDelivr, a free CDN that serves any public repo's files directly.
 Add this right before `</body>` on any page you want the widget on:
 
 ```html
@@ -35,6 +36,8 @@ Add this right before `</body>` on any page you want the widget on:
 
 Order matters: core → data → widget. That's it!!! a "Ask about Krithika"
 button appears in the bottom-right corner of the page. yippee!
+
+ALSO! One thing worth knowing: jsDelivr caches files for a few hours, so if you edit krithika-rag-data.js in the GitHub repo later to add new content, the live widget might not reflect it right away. If you ever need it to update immediately, hit https://purge.jsdelivr.net/gh/krithika-d/RAG-ask-about-krithika@main/krithika-rag-data.js in a browser and it'll force-refresh that file.
 
 ## Updating the content
 
