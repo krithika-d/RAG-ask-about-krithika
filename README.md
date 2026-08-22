@@ -21,6 +21,7 @@ Everything runs client-side in the browser with vanilla JS — three `<script>` 
   bottom-right chat panel). Safe to restyle to match your site's look.
 - `demo.html` — a placeholder page showing the widget wired up. Open it
   directly in a browser to try it. ( I linked it to my portfolio in later stages)
+  FOR CHECKING RAW HTML, I FIRST USED : https://htmlpreview.github.io/?https://github.com/krithika-d/RAG-ask-about-krithika/blob/main/demo.html
 
 ## how did I link my RAG to Portfolio (or to any website if you have to)
 
