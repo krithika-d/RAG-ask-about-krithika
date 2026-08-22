@@ -110,10 +110,14 @@
     var greeted = false;
     function openPanel() {
       panel.classList.add("kr-open");
+      launcher.classList.add("kr-active");
       if (!greeted) { greet(); greeted = true; }
       input.focus();
     }
-    function closePanel() { panel.classList.remove("kr-open"); }
+    function closePanel() {
+      panel.classList.remove("kr-open");
+      launcher.classList.remove("kr-active");
+    }
 
     launcher.addEventListener("click", function () {
       if (panel.classList.contains("kr-open")) closePanel(); else openPanel();
