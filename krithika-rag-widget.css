@@ -1,0 +1,102 @@
+/* krithika-rag-widget.css — styles for the "Ask about Krithika" recruiter widget */
+#kr-widget-launcher {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1f2937;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font: 600 14px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.22);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+#kr-widget-launcher:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0,0,0,0.28); }
+#kr-widget-launcher .kr-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: #34d399; flex: none;
+}
+
+#kr-widget-panel {
+  position: fixed;
+  bottom: 90px;
+  right: 24px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  height: 520px;
+  max-height: calc(100vh - 140px);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.28);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 999999;
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+}
+#kr-widget-panel.kr-open { display: flex; }
+
+#kr-widget-header {
+  background: #1f2937;
+  color: #fff;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+}
+#kr-widget-header .kr-title { font-weight: 700; font-size: 14px; }
+#kr-widget-header .kr-subtitle { font-size: 11.5px; color: #cbd5e1; margin-top: 2px; }
+#kr-widget-close {
+  background: transparent; border: none; color: #cbd5e1; font-size: 18px;
+  cursor: pointer; line-height: 1; padding: 4px;
+}
+#kr-widget-close:hover { color: #fff; }
+
+#kr-widget-messages {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 14px;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kr-msg { max-width: 88%; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; white-space: pre-wrap; }
+.kr-msg-bot { background: #fff; border: 1px solid #e5e7eb; align-self: flex-start; border-bottom-left-radius: 4px; }
+.kr-msg-user { background: #1f2937; color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+.kr-msg-source { font-size: 11px; color: #9ca3af; margin-top: 6px; }
+
+.kr-suggestions { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 14px 10px; background: #f9fafb; flex: none; }
+.kr-chip {
+  border: 1px solid #d1d5db; background: #fff; color: #374151; font-size: 11.5px;
+  padding: 6px 10px; border-radius: 999px; cursor: pointer; transition: background 0.15s;
+}
+.kr-chip:hover { background: #f3f4f6; }
+
+#kr-widget-inputrow {
+  display: flex; gap: 8px; padding: 12px; border-top: 1px solid #e5e7eb; flex: none; background: #fff;
+}
+#kr-widget-input {
+  flex: 1; border: 1px solid #d1d5db; border-radius: 10px; padding: 9px 11px;
+  font-size: 13.5px; outline: none; font-family: inherit;
+}
+#kr-widget-input:focus { border-color: #1f2937; }
+#kr-widget-send {
+  background: #1f2937; color: #fff; border: none; border-radius: 10px;
+  padding: 0 14px; font-weight: 600; font-size: 13px; cursor: pointer;
+}
+#kr-widget-send:hover { background: #111827; }
+#kr-widget-send:disabled { opacity: 0.5; cursor: not-allowed; }
+
+@media (max-width: 420px) {
+  #kr-widget-panel { right: 12px; left: 12px; width: auto; bottom: 84px; }
+  #kr-widget-launcher { right: 12px; }
+}
