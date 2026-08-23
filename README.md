@@ -77,6 +77,9 @@ question, the engine:
    pad out the answer).
 3. If nothing scores above a confidence threshold, it says so and points the
    recruiter to your email instead of guessing.
+   
+<img width="1082" height="422" alt="Screenshot 2026-08-23 at 2 03 13 PM" src="https://github.com/user-attachments/assets/0d04ef4d-9e5c-474f-bd9f-9027c9baef41" />
+
 
 ## Testing changes
 
